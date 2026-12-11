@@ -1,5 +1,5 @@
 {
-  "executado_em": "2026-12-11T02:04:17.322837-03:00",
+  "executado_em": "2026-12-11T02:04:51.691105-03:00",
   "estatisticas": {
     "linhas": 781502,
     "primeiro_mes": 202011,
@@ -21,10 +21,10 @@
     ]
   },
   "municipios": {
-    "linhas": 406591,
+    "linhas": 412163,
     "primeiro_mes": 202011,
-    "ultimo_mes": 202611,
-    "meses": 73,
+    "ultimo_mes": 202612,
+    "meses": 74,
     "colunas": [
       "AnoMes",
       "Municipio_Ibge",
